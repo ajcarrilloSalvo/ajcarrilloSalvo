@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m a Fullstack developer with skills in backend and frontend application development. My experience includes Laravel, Serverless, AWS Lambdas (javascript, python), Vue/Nuxt/Vuetify/Quasar, React/MUI, Nest/Express/Serverless Framework and Typescript. I have experience in project management, database design and agile methodologies.<br><br>Also, I’m a certified Scrum Professional, which includes Scrum Master, Scrum Developer Professional and Scrum Fundamentals. My English language skills are 67/100 on the EF SET scale, and C1 Advanced according to CEFR (Common European Framework of Reference).
+I’m a Fullstack developer with skills in backend and frontend application development. My experience includes React/Next.js/MUI/Shadcn, Nest/Express/Serverless Framework, Typescript, Serverless, AWS Lambda, Vue/Nuxt/Vuetify/Quasar, PHP/Laravel and Python/Django. I have experience in project management, database design and agile methodologies.<br><br>Also, I’m a certified Scrum Professional, which includes Scrum Master, Scrum Developer Professional and Scrum Fundamentals. My English language skills are 67/100 on the EF SET scale, and C1 Advanced according to CEFR (Common European Framework of Reference).
 
 
 ## 🌐 Socials:
